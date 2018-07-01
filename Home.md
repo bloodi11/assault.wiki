@@ -1,0 +1,1 @@
+Projekt hobbystyczny prostej, strategicznej gry turowej. W planach rozbudowa o sztuczną inteligencję z prostym algorytmem samo-uczącym.
